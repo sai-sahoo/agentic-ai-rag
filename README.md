@@ -24,7 +24,7 @@ Each folder is numbered in the order it is meant to be studied. Every notebook i
 ## Repository Layout
 
 ```
-langgraph/
+agentic-ai-rag/
 ├── 1.Workflows/            # 17 notebooks + 1 script covering LangGraph fundamentals
 ├── 2.Chatbot/              # Streamlit chatbot (tools + PDF RAG + SQLite checkpointer)
 │   ├── langgraph_backend.py
@@ -65,7 +65,7 @@ langgraph/
 ### 1. Install dependencies
 
 ```bash
-git clone <this-repo> langgraph && cd langgraph
+git clone <this-repo> agentic-ai-rag && cd agentic-ai-rag
 uv sync            # creates .venv and installs everything from uv.lock
 ```
 
